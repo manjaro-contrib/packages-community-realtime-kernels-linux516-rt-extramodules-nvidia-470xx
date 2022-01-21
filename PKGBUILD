@@ -15,7 +15,7 @@ _sver=94
 
 _extramodules=extramodules-5.16-rt-MANJARO
 pkgver=470.94
-pkgrel=1
+pkgrel=2
 pkgname=$_linuxprefix-nvidia-${_nver}xx
 _pkgname=nvidia
 _pkgver="${_nver}.${_sver}"
